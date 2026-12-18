@@ -6,9 +6,6 @@ name: Release — Build All Installers
 #   • workflow_dispatch   → manual run (skips release + README update)
 # ─────────────────────────────────────────────────────────────────────────────
 on:
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch:
 
 env:
